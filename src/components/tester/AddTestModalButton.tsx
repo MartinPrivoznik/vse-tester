@@ -12,22 +12,18 @@ import {
 import { Form } from "@nextui-org/form";
 import { Input } from "@nextui-org/input";
 import { FormEvent } from "react";
-import { useRouter } from "next/navigation";
 
 export const AddTestModalButton = ({
   text,
   variant = "solid",
   uploadTest,
   onFinish,
-  redirectToMyWork = false,
 }: {
   text: string;
   variant: "ghost" | "solid";
   uploadTest: (name: string, file: File) => Promise<void>;
   onFinish?: () => void;
-  redirectToMyWork?: boolean;
 }) => {
-  const router = useRouter();
   const { isOpen, onOpen, onOpenChange, onClose } = useDisclosure();
 
   const onSubmit = async (e: FormEvent<HTMLFormElement>) => {
@@ -40,10 +36,6 @@ export const AddTestModalButton = ({
 
     await uploadTest(name, file);
     onClose();
-
-    if (redirectToMyWork) {
-      router.push("/my-work");
-    }
 
     if (onFinish) {
       onFinish();

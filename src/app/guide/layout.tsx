@@ -3,11 +3,11 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Návod",
   description:
-    "Návod k použití VŠE Tester V2.0. Naučte se jak nahrávat testové soubory ve správném formátu a efektivně procvičovat otázky.",
+    "Jak připravit textový soubor s otázkami a odpověďmi ve formátu aplikace VŠE Tester a nahrát ho do VŠE Tester V2.0.",
   openGraph: {
     title: "Návod - VŠE Tester V2.0",
     description:
-      "Návod k použití VŠE Tester V2.0. Naučte se jak nahrávat testové soubory ve správném formátu.",
+      "Jak připravit textový soubor s otázkami a odpověďmi ve formátu aplikace VŠE Tester a nahrát ho do VŠE Tester V2.0.",
   },
 };
 

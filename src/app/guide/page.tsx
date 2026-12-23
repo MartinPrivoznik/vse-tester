@@ -11,7 +11,7 @@ export default function Home() {
       </div>
       <div className="flex flex-col items-center mt-5 max-w-[650px]">
         <p className="text-justify">
-          Pro nahrání testového souboru využijte možnost v přehledu testů.
+          Testový soubor nahrajete na stránce Domů.
           Soubory je nutné nahrávat ve stejném formátu jako v aplikaci VŠE
           Tester.
         </p>

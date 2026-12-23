@@ -3,26 +3,16 @@ export type SiteConfig = typeof siteConfig;
 export const siteConfig = {
   name: "VŠE Tester V2.0",
   description:
-    "Tester k procvičování otázek z textových souborů kompatibilní s aplikací VŠE Tester",
+    "Procvičování testových otázek z textových souborů (.txt) ve formátu aplikace VŠE Tester.",
   longDescription:
-    "Webová aplikace VŠE Tester V2.0 - nejlepší nástroj pro procvičování testových otázek. Nahrávejte své testy ve formátu .txt, procvičujte otázky online a zlepšujte své znalosti. Plně kompatibilní s aplikací VŠE Tester.",
+    "Webová aplikace pro procvičování testových otázek. Test se nahrává jako textový soubor (.txt) ve formátu aplikace VŠE Tester. Nahrané testy a průběh procvičování se ukládají ve vašem prohlížeči.",
   keywords: [
     "VŠE Tester",
-    "test",
     "tester",
-    "otázky",
-    "procvičování",
-    "studium",
-    "VŠE",
-    "Vysoká škola ekonomická",
-    "online tester",
-    "testovací aplikace",
-    "studijní pomůcka",
-    "učení",
-    "zkouška",
+    "testové otázky",
+    "procvičování otázek",
     "příprava na zkoušku",
-    "quiz",
-    "testování znalostí",
+    "txt",
   ],
   author: {
     name: "Martin Přívozník",
@@ -39,10 +29,6 @@ export const siteConfig = {
       href: "/",
     },
     {
-      label: "Moje testy",
-      href: "/my-work",
-    },
-    {
       label: "Návod",
       href: "/guide",
     },
@@ -51,10 +37,6 @@ export const siteConfig = {
     {
       label: "Domů",
       href: "/",
-    },
-    {
-      label: "Moje testy",
-      href: "/my-work",
     },
     {
       label: "Návod",
